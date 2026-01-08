@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Gloria+Hallelujah&family=Indie+Flower&family=Hubballi&family=Noto+Sans+Kannada:wght@300;400;700&family=Patrick+Hand&display=swap');
+
+@font-face {
+    font-family: 'Tunga';
+    src: url('/tunga.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    @font-face {
+        font-family: 'Malige';
+        src: url('/malige.ttf') format('truetype');
+        font-weight: normal;
+        font-style: normal;
+        font-display: swap;
+    }
+
+    body {
+        @apply bg-paper text-charcoal font-patrick cursor-none;
+        /* Hide default cursor */
+        background-image: radial-gradient(#E5E5E5 1px, transparent 1px);
+        background-size: 30px 30px;
+    }
+}
+
+@layer utilities {
+    .wobbly-box {
+        border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+    }
+
+    .torn-edge {
+        clip-path: polygon(0 0,
+                100% 0,
+                100% 10%,
+                98% 12%,
+                100% 15%,
+                97% 18%,
+                100% 20%,
+                98% 25%,
+                100% 30%,
+                96% 35%,
+                100% 40%,
+                98% 45%,
+                100% 50%,
+                97% 55%,
+                100% 60%,
+                98% 65%,
+                100% 70%,
+                96% 75%,
+                100% 80%,
+                98% 85%,
+                100% 90%,
+                97% 95%,
+                100% 100%,
+                0 100%);
+    }
+
+    .ruled-paper {
+        background-image: linear-gradient(#999 0.05em, transparent 0.05em);
+        background-size: 100% 2em;
+        line-height: 2em;
+        padding-top: 0.5em;
+    }
+
+    /* Custom Scrollbar for Hand-drawn feel */
+    .custom-scrollbar::-webkit-scrollbar {
+        width: 6px;
+    }
+
+    .custom-scrollbar::-webkit-scrollbar-track {
+        background: transparent;
+    }
+
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+        background-color: #2D2D2D;
+        border-radius: 10px;
+        opacity: 0.2;
+    }
+}
